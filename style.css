@@ -1,0 +1,17 @@
+body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        color: #ffffff;
+        background: #000000;
+    }
+strong {
+        color: #8e8b8b;
+}
+b {
+        color: #0078D4;
+}
+footer {
+        margin-top: 20px;
+        font-size: 0.7em;
+        color: #636262;
+    }
